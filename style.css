@@ -1,0 +1,103 @@
+/* Index page */
+.index-body {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 2;
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+.index-para-one {
+    margin-top: 200px;
+    color: darkolivegreen;
+    font-style: italic;
+}
+
+.index-links {
+    margin-top: 75px;
+    font-weight: bold;
+}
+
+
+
+
+/* Punk Planet page */
+body {
+    font-family: 'Gramond';
+    background-color: #E9E6E6;
+    text-align: justify;
+    line-height: 1.5;
+    hyphens: auto;
+}
+
+/* Using grid to create a layout similar to the magazine */
+.magazine-page {
+    display: grid;
+    grid-template-columns: 330px 700px;
+    max-width: 1070px;
+    margin: auto;
+    gap: 50px;
+}
+
+.question {
+    font-weight: bold;
+}
+
+.right {
+    text-align: center;
+}
+
+.main-image {
+    width: 90%;
+}
+
+/* Adding blockquote due to feedback. Using 50px to create distance from the main image */
+blockquote {
+    font-weight: bold;
+    margin-top: 50px;
+    margin: auto auto;
+    width: 550px;
+}
+
+.small-image {
+    width: 20%;
+    margin-top: 10px;
+}
+
+.page-number {
+    text-align: right;
+    margin-top: 300px;
+}
+
+.number {
+    font-weight: bold;
+}
+
+/* Styling for the added jQuery function */
+#panel, #flip {
+  text-align: center;
+  background-color: lightgrey;
+}
+
+#flip {
+    font-weight: bold;
+}
+
+#panel {
+    font-style: italic;
+}
+
+
+
+/* Reflection page */
+.reflection-body {
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: justify;
+    font-size: 30px;
+}
+
+.reflection-para {
+    color: darkolivegreen;
+    margin-top: 200px;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Styled magazine from Punk Planet</title>
+        <link rel="stylesheet" href="style.css">
+
+        <!-- Source: W3Schools jQuery slideUp() Method -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js">
+        </script>
+
+        <script> 
+        $(document).ready(function(){
+            $("#flip").click(function(){
+                $("#panel").slideUp("slow");
+            });
+        });
+        </script>
+    </head>
+
+    <body>
+        <!-- Creating this class to style a magazine looking page with columns -->
+        <div class="magazine-page">
+
+            <!-- Left column -->
+             <div class="left"> <!-- Creating a left class to make all paragraphs on the left side -->
+                    <p>prepared to take care of what's yours. Set a good example, set the standard, tell kids 
+                    that they're fucking up and that someone could get hurt.</p>
+                    <div class="question"><p>Hardcore is obviously something that has touched you for a long time. How has your relationship with the scene 
+                    changed since your "salad days," especially now after going through such a close call on tour?</p></div>
+                    <p>Anderson. It's different, of course. You go from seeing bands and older kids as larger-than-life people, 
+                    to them becoming your dearest friends. I try to stay away from all the "back in the day" mantras you hear from 
+                    people who've been around and have become bitter know-it-alls, like "Things are not what they used to be!" No shit, 
+                    genius, things change. Why would hardcore be any different? Why would you want it any other way? The scene isn't what it was, 
+                    but neither are the people who were involved. Change doesn't fall into a good/bad category, it's reality. I see a lot of mockery 
+                    and elitism towards new kids, which is ridiculous. It's as if some of the dudes that know everything about hardcore, know 
+                    everything about everything. I'm pretty sure we could find a million subjects that they don't know shit about. I don't know 
+                    what people get out of thinking that everyone around them is an idiot. I think that would feel terrible, shitty, and lonely. 
+                    "Man, I don't know any of these kids!" Well, that's your fault! Granted it can be a little disheartening to come to realize 
+                    that all your friendships have faded, but take the time to talk to someone new. Jesus. Just stop the fucking whining-sorry, 
+                    was that a little caustic? That kind of thinking is so common, and it gets under my skin. ¶ We get into hardcore because 
+                    we hear it and it kicks our ass. Then we get older and we get bored and so we start to ruin it? It's a really bad idea to get 
+                    too big for your britches. This is hardcore, it is supposed to be for the outsiders, so there should be no place for that 
+                    kind of thing. If that's the case, then fuck that. It's not the new kids that ruin a scene, it's the old guys who walk 
+                    around like they re hot shit. That judgmental attitude doesn't get you anywhere. ®</p>
+             </div>
+
+            <!-- Right column -->
+            <div class="right">
+                <img src="images/band-image.png" 
+                alt="Band image" 
+                class="main-image"> <!-- Creating a separate class for the images to be able to adjust the sizes -->
+
+                <blockquote>"EVEN AFTER WE HAD THE CARPET VIOLENTLY RIPPED
+                FROM UNDER OUR FEET AND WE WERE LAID OUT FLAT ON
+                OUR BACKS, THE LAST THING WE WERE WILLING TO <br>
+                DO WAS KILL THE BAND."</blockquote>
+
+                <img src="images/aesthetic-image.png" 
+                alt="aesthetic image" 
+                class="small-image">
+
+                <div class="page-number"> 
+                    <p>PUNK PLANET <span class="number">51</span></p> <!-- Using a span to be able to only style the number in bold -->
+                </div>
+            </div>
+
+        </div>
+
+        <div id="flip">Click here to hide information about the magazine</div>
+        <div id="panel">Punk Planet was a magazine with a focus on punk music and punk culture. The magazine focuses on the history of the music and inludes interviews.</div>
+
+    </body>
+</html>
